@@ -1,0 +1,209 @@
+{
+ "checked": "2026-12-29T16:32:45Z",
+ "since": "2026-12-02",
+ "tries": {},
+ "days": {
+  "2026-12-02": {
+   "label": "NSA\nwarning",
+   "why": "NSA encryption warning (confirmed).",
+   "status": "confirmed",
+   "links": [],
+   "from": "2026-12-02T20:00Z",
+   "to": "2026-12-03T04:00Z",
+   "label_de": "NSA-\nWarnung",
+   "why_de": "Warnung der NSA vor schwacher Verschlüsselung (bestätigt).",
+   "approx": true,
+   "move": -0.7
+  },
+  "2026-12-03": {
+   "label": "NSA fear,\nETF outflow",
+   "why": "Day after the NSA encryption warning (confirmed). ETFs lost $715.6M (reported).",
+   "status": "reported",
+   "links": [
+    {
+     "name": "TFTC (ETF flows)",
+     "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    }
+   ],
+   "from": "2026-12-03T04:00Z",
+   "to": "2026-12-04T17:00Z",
+   "label_de": "NSA-Angst,\nETF-Abfluss",
+   "why_de": "Tag nach der NSA-Warnung (bestätigt). Aus den ETFs flossen 715,6 Mio. $ ab (laut Medien).",
+   "move": -14.6
+  },
+  "2026-12-04": {
+   "label": "Quantum\ncrash",
+   "why": "NSA warning, $715.6M ETF outflow on 3 Dec (reported), OpenAI breakthrough rumour that its researchers denied, then forced selling (reported).",
+   "status": "reported",
+   "links": [
+    {
+     "name": "Yahoo",
+     "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://news.bloomberglaw.com/banking-law/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears"
+    }
+   ],
+   "from": "2026-12-04T17:00Z",
+   "to": "2026-12-05T02:00Z",
+   "label_de": "Quanten-\nCrash",
+   "why_de": "NSA-Warnung, 715,6 Mio. $ ETF-Abfluss am 3. Dez. (laut Medien), Gerücht über einen OpenAI-Durchbruch, das OpenAI-Forscher bestritten, danach Zwangsverkäufe (laut Medien).",
+   "move": -14.4
+  },
+  "2026-12-05": {
+   "label": "Crash\nlow",
+   "why": "Same encryption fear and more forced selling (reported). No separate trigger found.",
+   "status": "unclear",
+   "links": [],
+   "from": "2026-12-05T10:00Z",
+   "to": "2026-12-05T13:00Z",
+   "label_de": "Crash-\nTief",
+   "why_de": "Dieselbe Angst um die Verschlüsselung und weitere Zwangsverkäufe (laut Medien). Kein eigener Auslöser gefunden.",
+   "move": -6.9
+  },
+  "2026-12-06": {
+   "label": "Rebound",
+   "why": "Anthropic and OpenAI said on 5 Dec the weaknesses were no immediate threat (confirmed). Dip buying (reported). Rebound ran 6-7 Dec.",
+   "status": "confirmed",
+   "links": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/anthropic-openai-encryption-weaknesses-joint-statement-120726"
+    }
+   ],
+   "from": "2026-12-06T00:00Z",
+   "to": "2026-12-07T09:00Z",
+   "label_de": "Erholung",
+   "why_de": "Anthropic und OpenAI sagten am 5. Dez., die Schwächen seien keine unmittelbare Gefahr (bestätigt). Käufer nutzten den tiefen Preis (laut Medien). Die Erholung lief am 6. und 7. Dez.",
+   "approx": true,
+   "move": 12.7
+  },
+  "2026-12-09": {
+   "label": "ETF inflow,\nFed day",
+   "why": "ETFs took in $418M on 8 Dec (reported). The Fed decision came at 20:00 Vienna, after the high.",
+   "status": "reported",
+   "links": [
+    {
+     "name": "TFTC (ETF flows)",
+     "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    }
+   ],
+   "from": "2026-12-09T06:00Z",
+   "to": "2026-12-09T19:00Z",
+   "label_de": "ETF-Zufluss,\nFed-Tag",
+   "why_de": "In die ETFs flossen am 8. Dez. 418 Mio. $ (laut Medien). Die Fed-Entscheidung kam um 20:00 Uhr Wiener Zeit, nach dem Hoch.",
+   "move": 7.1
+  },
+  "2026-12-10": {
+   "label": "Fed\nhike",
+   "why": "Fed raised rates to 4.00-4.25% the evening before (confirmed). Stocks and gold fell too.",
+   "status": "confirmed",
+   "links": [
+    {
+     "name": "InsideBitcoins",
+     "url": "https://insidebitcoins.com/news/fed-raises-rates-december-2026-bitcoin-below-50000"
+    }
+   ],
+   "from": "2026-12-09T19:00Z",
+   "to": "2026-12-11T00:00Z",
+   "label_de": "Fed-Zins-\nerhöhung",
+   "why_de": "Die Fed erhöhte am Abend davor die Zinsen auf 4,00-4,25 % (bestätigt). Auch Aktien und Gold fielen.",
+   "move": -7.9
+  },
+  "2026-12-14": {
+   "label": "ETF\noutflows",
+   "why": "14-16 Dec: ETFs lost about $825M in three days, plus rate worries and weak stocks (reported).",
+   "status": "reported",
+   "links": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
+    },
+    {
+     "name": "TFTC (ETF flows)",
+     "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    }
+   ],
+   "from": "2026-12-14T00:00Z",
+   "to": "2026-12-16T16:00Z",
+   "label_de": "ETF-\nAbflüsse",
+   "why_de": "14.-16. Dez.: Aus den ETFs flossen in drei Tagen rund 825 Mio. $ ab, dazu Zinssorgen und schwache Aktien (laut Medien).",
+   "move": -10.0
+  },
+  "2026-12-17": {
+   "label": "Stock rally,\nsqueeze",
+   "why": "17-19 Dec: stocks rallied, six days of ETF outflows ended, short sellers forced to buy (reported).",
+   "status": "reported",
+   "links": [
+    {
+     "name": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+    }
+   ],
+   "from": "2026-12-17T00:00Z",
+   "to": "2026-12-19T08:00Z",
+   "label_de": "Aktien-Rally,\nShort Squeeze",
+   "why_de": "17.-19. Dez.: Aktien stiegen, sechs Tage mit ETF-Abflüssen endeten, Leerverkäufer mussten kaufen (laut Medien).",
+   "move": 7.3
+  },
+  "2026-12-21": {
+   "label": "ETF\noutflow",
+   "why": "20-21 Dec: ETFs lost another $217M on Monday (reported).",
+   "status": "reported",
+   "links": [
+    {
+     "name": "TFTC (ETF flows)",
+     "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    }
+   ],
+   "from": "2026-12-20T14:00Z",
+   "to": "2026-12-21T21:00Z",
+   "label_de": "ETF-\nAbfluss",
+   "why_de": "20.-21. Dez.: Am Montag flossen weitere 217 Mio. $ aus den ETFs ab (laut Medien).",
+   "move": -5.1
+  },
+  "2026-12-22": {
+   "label": "Claude\ncrypto notes",
+   "why": "Anthropic published Claude's crypto notes. Biggest jump 21:00-23:00 Vienna.",
+   "status": "reported",
+   "links": [],
+   "from": "2026-12-22T19:45Z",
+   "to": "2026-12-22T23:00Z",
+   "label_de": "Claudes\nKrypto-Notizen",
+   "why_de": "Anthropic veröffentlichte Claudes Notizen zur Kryptografie. Der größte Sprung kam zwischen 21:00 und 23:00 Uhr Wiener Zeit.",
+   "move": 7.7
+  },
+  "2026-12-24": {
+   "label": "Mixed\nreasons",
+   "status": "unclear",
+   "why": "No single clear cause. Media named the US-China trade truce extension (23-24 Dec), falling oil, tech-stock gains and ETF inflows of $281.7M, in thin holiday trading.",
+   "links": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+    }
+   ],
+   "from": "2026-12-24T05:00Z",
+   "to": "2026-12-24T17:00Z",
+   "label_de": "Mehrere\nGründe",
+   "why_de": "Kein einzelner klarer Grund. Medien nannten die verlängerte Handelspause zwischen USA und China (23.-24. Dez.), fallendes Öl, steigende Tech-Aktien und ETF-Zuflüsse von 281,7 Mio. $, bei dünnem Feiertagshandel.",
+   "move": 5.5
+  },
+  "2026-12-28": {
+   "label": "Cuba strike,\nMt. Gox",
+   "why": "27-28 Dec: the drop began BEFORE the Cuba strike, so the strike is not the full cause. Mt. Gox moved 34,358 BTC, no sale confirmed.",
+   "status": "unclear",
+   "links": [],
+   "from": "2026-12-27T20:00Z",
+   "to": "2026-12-28T08:00Z",
+   "label_de": "Kuba-Angriff,\nMt. Gox",
+   "why_de": "27.-28. Dez.: Der Rückgang begann VOR dem Angriff auf Kuba, er erklärt also nicht alles. Mt. Gox bewegte 34.358 BTC, ein Verkauf ist nicht bestätigt.",
+   "move": -4.4
+  }
+ }
+}
