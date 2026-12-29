@@ -23,9 +23,16 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:1px}
 #labels button{position:absolute;left:0;top:0;pointer-events:auto;border:1px solid transparent;border-radius:4px;color:#fff;font:600 11px/1.25 system-ui,sans-serif;padding:3px 6px;white-space:pre;text-align:center;cursor:pointer}
 #labels .up{background:#00695c}#labels .down{background:#880e4f}#labels .noise{background:#e6e6e6;color:#111}
 #labels button.sel,#labels button:focus-visible{border-color:#fff;outline:none;z-index:2}
-#info{padding:12px 14px;border-top:1px solid #333;height:150px;overflow:auto}
+#panels{display:flex;border-top:1px solid #333;height:216px}
+#info,#forecast{flex:1;padding:12px 14px;overflow:auto}
+#forecast{border-left:1px solid #333}
+#forecast h2{font-size:16px;margin:0 0 6px}#forecast p{margin:6px 0 0;max-width:80ch}#forecast .small{font-size:13px}
+#bar{display:flex;gap:2px;height:28px;border-radius:5px;overflow:hidden;font-weight:700;color:#111}
+#bar span{display:flex;align-items:center;justify-content:center;min-width:38px}
+#odds{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:6px;font-size:14px}
 #info b{font-size:16px}#info p{margin:4px 0;max-width:80ch}
 #info a{color:#7ab8ff;margin-right:12px}
+@media(max-width:760px){body{height:auto}#wrap{flex:none;height:52dvh}#panels{display:block;height:auto}#info{min-height:150px}#forecast{border-left:0;border-top:1px solid #333}}
 @media(max-width:480px){#controls{gap:4px}#controls button{padding:0 8px;font-size:13px}#controls [data-lang=en]{margin-left:4px}}
 </style>
 <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js" integrity="sha384-stKllnUqA9AD0gsKCuUtf5XlqAW7PwIgDagoNsTWkjkBmJ/GZ/uHTgEBxdLV2VSK" crossorigin="anonymous"></script>
@@ -34,7 +41,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:1px}
 <div id="controls"><button data-tf="5m"></button><button data-tf="1h"></button><button data-tf="1d"></button><button data-lang="en" lang="en">English</button><button data-lang="de" lang="de">Deutsch</button></div></header>
 <div id="legend"></div>
 <div id="wrap"><div id="chart"></div><div id="labels"></div></div>
-<div id="info"></div>
+<div id="panels"><div id="info"></div><section id="forecast" aria-labelledby="fhead"></section></div>
 <script>
 const $ = id => document.getElementById(id);
 const T = {
@@ -42,13 +49,23 @@ const T = {
     hint: "Hover over or tap a label to see why BTC moved.", up: "News, price up", down: "News, price down", noise: "Market noise",
     status: {confirmed: "✅ Confirmed", reported: "📰 Reported by media", unclear: "❓ Cause not proven"},
     provisional: "day not finished, will be checked again after the close", applies: "Applied", approx: "start time estimated", vienna: "Vienna time",
-    inTime: "in that time", day: "on that day", checked: "news checked", late: "news check is late", failed: "could not load", prices: "prices", news: "news",
+    inTime: "in that time", day: "on that day", checked: "news checked", late: "news check is late", failed: "could not load", prices: "prices", news: "news", forecast: "forecast",
+    fHead: "🧠 Claude's view, next 24 hours", fUp: "Up more than 2%", fFlat: "Within ±2%", fDown: "Down more than 2%", why: "Why",
+    fMade: (d, p) => `Made ${d} (Vienna time) at $${p}`, fOld: "This forecast is over, the next one comes in the morning.", fNone: "No forecast yet.",
+    fTrackNone: "Track record: first result after 24 hours.",
+    fTrack: (n, hit, better) => `Track record: ${n} checked, the most likely outcome came true ${hit}×. So far Claude is ${better > 0 ? "better than" : better < 0 ? "worse than" : "equal to"} simply using last year's average${n < 30 ? " (too few results to judge)" : ""}.`,
+    fNote: "Only Claude's opinion. Not guaranteed and not financial advice.",
     since: d => `Prices for this timeframe start on ${d}`},
   de: {locale: "de-AT", title: "BTC-News-Chart", tf: {"5m": "5 Min", "1h": "1 Std", "1d": "1 Tag"}, loading: "Lädt…",
     hint: "Fahre über ein Label oder tippe darauf, um den Grund zu sehen.", up: "News, Kurs steigt", down: "News, Kurs fällt", noise: "Marktrauschen",
     status: {confirmed: "✅ Bestätigt", reported: "📰 Laut Medien", unclear: "❓ Grund nicht bewiesen"},
     provisional: "Tag läuft noch, wird nach Tagesende neu geprüft", applies: "Wirkte", approx: "Beginn geschätzt", vienna: "Wiener Zeit",
-    inTime: "in dieser Zeit", day: "an diesem Tag", checked: "News geprüft", late: "News-Prüfung ist verspätet", failed: "nicht geladen", prices: "Kurse", news: "News",
+    inTime: "in dieser Zeit", day: "an diesem Tag", checked: "News geprüft", late: "News-Prüfung ist verspätet", failed: "nicht geladen", prices: "Kurse", news: "News", forecast: "Prognose",
+    fHead: "🧠 Claudes Einschätzung, nächste 24 Stunden", fUp: "Mehr als 2 % rauf", fFlat: "Innerhalb von ±2 %", fDown: "Mehr als 2 % runter", why: "Warum",
+    fMade: (d, p) => `Erstellt am ${d} (Wiener Zeit) bei $${p}`, fOld: "Diese Prognose ist abgelaufen, die nächste kommt am Morgen.", fNone: "Noch keine Prognose.",
+    fTrackNone: "Bisherige Treffer: erstes Ergebnis nach 24 Stunden.",
+    fTrack: (n, hit, better) => `Bisherige Treffer: ${n} geprüft, das wahrscheinlichste Ergebnis traf ${hit}× ein. Bisher ist Claude ${better > 0 ? "besser als" : better < 0 ? "schlechter als" : "gleich gut wie"} der einfache Durchschnitt des letzten Jahres${n < 30 ? " (noch zu wenige Ergebnisse für ein Urteil)" : ""}.`,
+    fNote: "Nur Claudes Meinung. Keine Garantie und keine Finanzberatung.",
     since: d => `Kurse für diese Ansicht gibt es ab ${d}`},
 };
 const STEP = {"5m": 300, "1h": 3600, "1d": 86400}, HISTORY = {"5m": 5000, "1h": 5000, "1d": 1500};
@@ -57,7 +74,7 @@ const BG = {up: "rgba(8,153,129,.30)", down: "rgba(242,54,69,.26)"};
 const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch { return null; } };
 
 let lang = store("lang") === "de" ? "de" : "en", tf = STEP[store("tf")] ? store("tf") : "1d";
-let bars = [], news = {}, since = Infinity, checked = "", tags = [], selected = null, drawn = "", errors = [], redraw = () => {};
+let forecasts = [], bars = [], news = {}, since = Infinity, checked = "", tags = [], selected = null, drawn = "", errors = [], redraw = () => {};
 const t = () => T[lang];
 const zone = () => tf === "1d" ? "UTC" : "Europe/Vienna";  // daily candles are UTC days, everything else is shown in Vienna time
 const fmt = (sec, o, tz = zone()) => new Date(sec * 1000).toLocaleString(t().locale, {timeZone: tz, ...o});
@@ -68,6 +85,7 @@ const chart = LightweightCharts.createChart($("chart"), {
   autoSize: true,
   layout: {background: {color: "#0f0f0f"}, textColor: "#c8c8c8"},
   grid: {vertLines: {color: "#1c1c1c"}, horzLines: {color: "#1c1c1c"}},
+  handleScroll: {vertTouchDrag: false},  // so the page can be scrolled on a phone
   crosshair: {mode: 0}, rightPriceScale: {borderColor: "#333", scaleMargins: {top: .15, bottom: .15}},
   timeScale: {rightOffset: 4, borderColor: "#333", timeVisible: true,
     tickMarkFormatter: (s, type) => fmt(s, type === 0 ? {year: "numeric"} : type === 1 ? {month: "short"} : type === 2 ? DAYMONTH : CLOCK)},
@@ -143,6 +161,36 @@ async function loadNews() {
     n.cls = n.noise ? "noise" : n.move >= 0 ? "up" : "down";
   }
   news = j.days; checked = j.checked; since = Date.parse(j.since) / 1000;
+}
+async function loadForecast() {
+  const r = await fetch("forecast.json", {cache: "no-store"});
+  if (!r.ok) throw Error("forecast");
+  forecasts = await r.json();
+}
+const KINDS = [["up", "fUp", "🟢", "#16c79a"], ["flat", "fFlat", "⚪", "#f2f2f2"], ["down", "fDown", "🔴", "#f23645"]];
+function miss(p, result) {  // Brier score: 0 = perfect, 2 = completely wrong
+  return KINDS.reduce((s, [k]) => s + (p[k] / 100 - (k === result ? 1 : 0)) ** 2, 0);
+}
+function showForecast() {
+  const L = t(), box = $("forecast"), f = forecasts.at(-1);
+  const make = (tag, text, cls, to = box) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; to.append(e); return e; };
+  box.replaceChildren();
+  make("h2", L.fHead).id = "fhead";
+  if (!f) { make("p", L.fNone, "muted"); return; }
+  if (Date.parse(f.until) < Date.now()) make("p", L.fOld, "muted");
+  const bar = make("div"), odds = make("div");
+  bar.id = "bar"; bar.setAttribute("aria-hidden", "true"); odds.id = "odds";
+  for (const [k, text, icon, color] of KINDS) {
+    const s = make("span", f[k] + "%", "", bar); s.style.background = color; s.style.flex = `${f[k]} 0 0`;
+    make("span", `${icon} ${L[text]}: ${f[k]}%`, "", odds);
+  }
+  make("p", L.fNote, "small");
+  make("p", `${L.why}: ${lang === "de" ? f.why_de : f.why}`);
+  const done = forecasts.filter(x => x.result);
+  const hit = done.filter(x => x[x.result] === Math.max(x.up, x.flat, x.down)).length;
+  const better = done.reduce((s, x) => s + miss(x.base, x.result) - miss(x, x.result), 0);
+  make("p", done.length ? L.fTrack(done.length, hit, Math.abs(better) < 1e-9 ? 0 : better) : L.fTrackNone, "small muted");
+  make("p", L.fMade(fmt(Date.parse(f.made) / 1000, {...DAYMONTH, ...CLOCK}, "Europe/Vienna"), f.price.toLocaleString(L.locale, {maximumFractionDigits: 0})), "small muted");
 }
 function paint() {  // news that covers most of a candle decides its background; no news = market noise = no colour
   const step = STEP[tf], best = new Array(bars.length).fill(0);
@@ -230,15 +278,15 @@ function texts() {
     stale && "⚠️ " + L.late, errors.length && `⚠️ ${L.failed}: ${errors.map(e => L[e] || e).join(", ")}`].filter(Boolean).join(" · ");
 }
 async function refresh() {
-  const res = await Promise.allSettled([loadNews().then(() => { if (bars.length) paint(); }), loadCandles()]);
-  errors = res.map((r, i) => r.status === "rejected" ? ["news", "prices"][i] : null).filter(Boolean);
-  paint(); texts(); build();
+  const res = await Promise.allSettled([loadNews().then(() => { if (bars.length) paint(); }), loadCandles(), loadForecast()]);
+  errors = res.map((r, i) => r.status === "rejected" ? ["news", "prices", "forecast"][i] : null).filter(Boolean);
+  paint(); texts(); build(); showForecast();
 }
 for (const b of document.querySelectorAll("[data-tf]")) b.onclick = () => {
   if (b.dataset.tf === tf) return;
   tf = b.dataset.tf; store("tf", tf); bars = []; tags = []; $("labels").replaceChildren();
   texts(); refresh();
 };
-for (const b of document.querySelectorAll("[data-lang]")) b.onclick = () => { lang = b.dataset.lang; store("lang", lang); chart.applyOptions({localization: {locale: t().locale}}); texts(); build(); };
+for (const b of document.querySelectorAll("[data-lang]")) b.onclick = () => { lang = b.dataset.lang; store("lang", lang); chart.applyOptions({localization: {locale: t().locale}}); texts(); build(); showForecast(); };
 texts(); refresh(); setInterval(refresh, 60000); place();
 </script></body></html>

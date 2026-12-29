@@ -1,0 +1,17 @@
+[
+ {
+  "made": "2026-12-29T17:29Z",
+  "until": "2026-12-30T17:29Z",
+  "price": 48216.0,
+  "up": 15,
+  "flat": 64,
+  "down": 21,
+  "why": "BTC has stayed between 48,000 and 50,000 for a week and lost a little today. The only data due before the window ends is the Chicago PMI at 15:45 Vienna. The Fed minutes come at 20:00, after the window. Holiday trading is thin, and 34,358 BTC moved by Mt. Gox could still be sold, so a drop is a bit more likely than a rise.",
+  "why_de": "BTC liegt seit einer Woche zwischen 48.000 und 50.000 und hat heute etwas verloren. Vor Fensterende kommt nur der Chicago-PMI um 15:45 Uhr Wiener Zeit. Das Fed-Protokoll kommt erst um 20:00 Uhr. Der Feiertagshandel ist dünn, und von Mt. Gox bewegte 34.358 BTC könnten noch verkauft werden. Ein Fall ist etwas wahrscheinlicher als ein Anstieg.",
+  "base": {
+   "up": 12,
+   "flat": 72,
+   "down": 16
+  }
+ }
+]
