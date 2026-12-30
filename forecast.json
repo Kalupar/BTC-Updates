@@ -13,5 +13,20 @@
    "flat": 72,
    "down": 16
   }
+ },
+ {
+  "made": "2026-12-30T06:25Z",
+  "until": "2026-12-31T06:25Z",
+  "price": 48753.0,
+  "up": 15,
+  "flat": 61,
+  "down": 24,
+  "why": "Since 25 Dec BTC has stayed between about 47,700 and 50,700, so the base rates point to flat. The Fed raised rates on 9 Dec, and its meeting notes come out today at 20:00 Vienna. That could move the price. ETFs had a small outflow of $12.6M on 29 Dec, and Mt. Gox coins are still being moved.",
+  "why_de": "Seit 25. Dez. lag BTC zwischen etwa 47.700 und 50.700, die Grundquoten sprechen also für seitwärts. Die Fed hat am 9. Dez. die Zinsen erhöht, ihr Sitzungsprotokoll kommt heute um 20:00 Wiener Zeit. Das könnte den Kurs bewegen. ETFs hatten am 29. Dez. einen kleinen Abfluss von 12,6 Mio. $, und Mt.-Gox-Coins werden weiter bewegt.",
+  "base": {
+   "up": 12,
+   "flat": 72,
+   "down": 16
+  }
  }
 ]
