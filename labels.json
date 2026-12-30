@@ -1,7 +1,9 @@
 {
- "checked": "2026-12-30T21:25:02Z",
+ "checked": "2026-12-30T22:26:00Z",
  "since": "2026-12-02",
- "tries": {},
+ "tries": {
+  "2026-12-30 running": 1
+ },
  "days": {
   "2026-12-02": {
    "label": "NSA\nwarning",
@@ -204,6 +206,21 @@
    "label_de": "Kuba-Angriff,\nMt. Gox",
    "why_de": "27.-28. Dez.: Der Rückgang begann VOR dem Angriff auf Kuba, er erklärt also nicht alles. Mt. Gox bewegte 34.358 BTC, ein Verkauf ist nicht bestätigt.",
    "move": -4.4
+  },
+  "2026-12-30": {
+   "label": "No clear\nnews",
+   "label_de": "Keine klaren\nNews",
+   "why": "We found no news behind the jump from 22:00 to 23:25 Vienna time (up to 50,000). The Fed minutes at 20:00 did not move the price, and the price was flat for 2 hours after them. The quick rise at 06:00 also had no clear cause. This looks like market noise.",
+   "why_de": "Für den Sprung von 22:00 bis 23:25 Uhr Wiener Zeit (bis 50.000) haben wir keine Nachricht gefunden. Das Fed-Protokoll um 20:00 Uhr hat den Preis nicht bewegt, danach blieb er 2 Stunden flach. Auch der schnelle Anstieg um 06:00 Uhr hatte keinen klaren Grund. Das wirkt wie Marktrauschen.",
+   "status": "unclear",
+   "links": [
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"
+    }
+   ],
+   "noise": true,
+   "provisional": true
   }
  }
 }
