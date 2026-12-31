@@ -1,8 +1,9 @@
 {
- "checked": "2026-12-30T23:25:01Z",
+ "checked": "2026-12-31T00:25:57Z",
  "since": "2026-12-02",
  "tries": {
-  "2026-12-30 running": 1
+  "2026-12-30 running": 1,
+  "2026-12-30 final": 1
  },
  "days": {
   "2026-12-02": {
@@ -208,19 +209,28 @@
    "move": -4.4
   },
   "2026-12-30": {
-   "label": "No clear\nnews",
-   "label_de": "Keine klaren\nNews",
-   "why": "We found no news behind the jump from 22:00 to 23:25 Vienna time (up to 50,000). The Fed minutes at 20:00 did not move the price, and the price was flat for 2 hours after them. The quick rise at 06:00 also had no clear cause. This looks like market noise.",
-   "why_de": "Für den Sprung von 22:00 bis 23:25 Uhr Wiener Zeit (bis 50.000) haben wir keine Nachricht gefunden. Das Fed-Protokoll um 20:00 Uhr hat den Preis nicht bewegt, danach blieb er 2 Stunden flach. Auch der schnelle Anstieg um 06:00 Uhr hatte keinen klaren Grund. Das wirkt wie Marktrauschen.",
+   "label": "Quantum deal?\nShort squeeze",
+   "label_de": "Quanten-Einigung?\nShort-Squeeze",
+   "why": "BTC rose from about 48,280 to 49,990 between 22:00 and 01:00. At 21:41 a Bitcoin developer posted a compromise on the planned quantum-safe upgrade, and some traders linked the jump to it. Major outlets said the cause was unclear. Forced buying by short sellers added to the rise.",
+   "why_de": "BTC stieg zwischen 22:00 und 01:00 von etwa 48.280 auf 49.990. Um 21:41 stellte ein Bitcoin-Entwickler einen Kompromiss zum geplanten quantensicheren Upgrade vor, den einige Händler mit dem Anstieg verbanden. Große Medien nannten den Grund unklar. Zwangskäufe von Leerverkäufern verstärkten den Anstieg.",
    "status": "unclear",
    "links": [
     {
-     "name": "Cointelegraph",
-     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"
+     "name": "Delving Bitcoin (Corallo post)",
+     "url": "https://delvingbitcoin.org/t/waystone-updates/4108"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/84380"
     }
    ],
-   "noise": true,
-   "provisional": true
+   "from": "2026-12-30T20:41Z",
+   "to": "2026-12-31T00:00Z",
+   "move": 3.3
   }
  }
 }
