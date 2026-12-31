@@ -1,9 +1,10 @@
 {
- "checked": "2026-12-31T00:25:57Z",
+ "checked": "2026-12-31T01:25:53Z",
  "since": "2026-12-02",
  "tries": {
   "2026-12-30 running": 1,
-  "2026-12-30 final": 1
+  "2026-12-30 final": 1,
+  "2026-12-31 running": 1
  },
  "days": {
   "2026-12-02": {
@@ -231,6 +232,25 @@
    "from": "2026-12-30T20:41Z",
    "to": "2026-12-31T00:00Z",
    "move": 3.3
+  },
+  "2026-12-31": {
+   "label": "No clear news",
+   "label_de": "Keine klare Nachricht",
+   "why": "BTC started rising around 22:00 Vienna on 30 Dec and kept climbing past midnight. Bitcoin Magazine says the cause is unclear. Forced closing of bets on falling prices added fuel. Some traders point to a Bitcoin quantum-safety plan posted at 21:41, but no proof links the two.",
+   "why_de": "BTC stieg ab etwa 22:00 Uhr Wiener Zeit am 30. Dez. und legte nach Mitternacht weiter zu. Laut Bitcoin Magazine ist der Grund unklar. Zwangsschließungen von Wetten auf fallende Kurse verstärkten den Anstieg. Manche Händler nennen einen Quanten-Schutzplan für Bitcoin (21:41), ein Zusammenhang ist aber nicht belegt.",
+   "status": "unclear",
+   "links": [
+    {
+     "name": "Bitcoin Magazine (rally)",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+    },
+    {
+     "name": "Bitcoin Magazine (Waystone)",
+     "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+    }
+   ],
+   "noise": true,
+   "provisional": true
   }
  }
 }
