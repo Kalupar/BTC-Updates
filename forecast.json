@@ -32,5 +32,20 @@
   },
   "move": 5.02,
   "result": "up"
+ },
+ {
+  "made": "2026-12-31T07:25Z",
+  "until": "2027-01-01T07:25Z",
+  "price": 50989.0,
+  "up": 19,
+  "flat": 55,
+  "down": 26,
+  "why": "BTC rose about 5% in 24h, mostly because short sellers were forced to buy back from 22:00 Vienna on 30 Dec. Reports say $50-52k has many sell orders. New Year's Eve trading is thin, and only US jobless claims at 14:30 are due, so flat is most likely. A partial pullback is a bit more likely than a further jump.",
+  "why_de": "BTC stieg in 24 Std. um rund 5 %, vor allem weil Leerverkäufer ab 22:00 Uhr Wiener Zeit am 30.12. zurückkaufen mussten. Laut Berichten liegen bei 50-52k viele Verkaufsaufträge. Zu Silvester wird wenig gehandelt, nur US-Arbeitslosenzahlen um 14:30, daher ist seitwärts am wahrscheinlichsten. Ein Rücksetzer ist etwas wahrscheinlicher als ein weiterer Sprung.",
+  "base": {
+   "up": 12,
+   "flat": 72,
+   "down": 16
+  }
  }
 ]
