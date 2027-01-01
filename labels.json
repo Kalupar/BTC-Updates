@@ -1,10 +1,11 @@
 {
- "checked": "2026-12-31T23:25:02Z",
+ "checked": "2027-01-01T00:26:07Z",
  "since": "2026-12-02",
  "tries": {
   "2026-12-30 running": 1,
   "2026-12-30 final": 1,
-  "2026-12-31 running": 1
+  "2026-12-31 running": 1,
+  "2026-12-31 final": 1
  },
  "days": {
   "2026-12-02": {
@@ -235,22 +236,25 @@
   },
   "2026-12-31": {
    "label": "No clear news",
-   "label_de": "Keine klare Nachricht",
-   "why": "BTC started rising around 22:00 Vienna on 30 Dec and kept climbing past midnight. Bitcoin Magazine says the cause is unclear. Forced closing of bets on falling prices added fuel. Some traders point to a Bitcoin quantum-safety plan posted at 21:41, but no proof links the two.",
-   "why_de": "BTC stieg ab etwa 22:00 Uhr Wiener Zeit am 30. Dez. und legte nach Mitternacht weiter zu. Laut Bitcoin Magazine ist der Grund unklar. Zwangsschließungen von Wetten auf fallende Kurse verstärkten den Anstieg. Manche Händler nennen einen Quanten-Schutzplan für Bitcoin (21:41), ein Zusammenhang ist aber nicht belegt.",
+   "label_de": "Keine klare\nNachricht",
+   "why": "No clear news. BTC gave back its overnight rally and fell from about 50,960 to 48,880 between 15:00 and 17:00 Vienna, near the US market open. Reports blame Iran strike worries, higher oil and Fed rate fears, but that news came out before the overnight rise, so it doesn't explain the drop.",
+   "why_de": "Keine klare Nachricht. BTC gab den Anstieg der Nacht wieder ab und fiel zwischen 15:00 und 17:00 Wiener Zeit, rund um die US-Börseneröffnung, von etwa 50.960 auf 48.880. Berichte nennen Iran-Sorgen, teureres Öl und Zinsangst, doch diese Nachrichten kamen schon vor dem Anstieg in der Nacht.",
    "status": "unclear",
    "links": [
     {
-     "name": "Bitcoin Magazine (rally)",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
     },
     {
-     "name": "Bitcoin Magazine (Waystone)",
-     "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "name": "Cryptoticker",
+     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
     }
    ],
-   "noise": true,
-   "provisional": true
+   "noise": true
   }
  }
 }
