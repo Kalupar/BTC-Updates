@@ -46,6 +46,8 @@
    "up": 12,
    "flat": 72,
    "down": 16
-  }
+  },
+  "move": -3.29,
+  "result": "down"
  }
 ]
