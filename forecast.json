@@ -49,5 +49,20 @@
   },
   "move": -3.29,
   "result": "down"
+ },
+ {
+  "made": "2027-01-01T08:25Z",
+  "until": "2027-01-02T08:25Z",
+  "price": 49412.0,
+  "up": 20,
+  "flat": 58,
+  "down": 22,
+  "why": "BTC is down 3.4% in 24 hours after the 30-31 Dec rally faded, and over $90M in bets on rising prices were forced shut. No economic data is due before Saturday 09:25 Vienna, and New Year plus the weekend means thin trading. Swings have been big lately, so a 2% move either way is still quite possible.",
+  "why_de": "BTC ist in 24 Stunden um 3,4 % gefallen, nachdem der Anstieg vom 30./31. Dez. verpufft ist. Über 90 Mio. $ an Wetten auf steigende Kurse wurden zwangsweise geschlossen. Bis Samstag 09:25 Uhr Wien sind keine Wirtschaftsdaten angesetzt, und Neujahr plus Wochenende bedeuten wenig Handel. Zuletzt schwankte der Kurs stark, daher bleibt eine Bewegung von 2 % in jede Richtung gut möglich.",
+  "base": {
+   "up": 12,
+   "flat": 72,
+   "down": 16
+  }
  }
 ]
