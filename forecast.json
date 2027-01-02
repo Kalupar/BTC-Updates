@@ -64,5 +64,20 @@
    "flat": 72,
    "down": 16
   }
+ },
+ {
+  "made": "2027-01-02T06:25Z",
+  "until": "2027-01-03T06:25Z",
+  "price": 46959.0,
+  "up": 22,
+  "flat": 51,
+  "down": 27,
+  "why": "BTC fell almost 5% in a day after new US and Israeli strikes on Iran, and Iran has promised to hit back. Trump speaks at 15:00 Vienna time, and oil jumped about 9%. Big news on a weekend makes a large move in either direction more likely, with a slight tilt down.",
+  "why_de": "BTC fiel nach neuen Angriffen der USA und Israels auf den Iran an einem Tag fast 5 %, und der Iran hat Vergeltung angekündigt. Trump spricht um 15:00 Uhr Wiener Zeit, und der Ölpreis ist um etwa 9 % gestiegen. Große Nachrichten am Wochenende machen einen starken Ausschlag in beide Richtungen wahrscheinlicher, mit leichter Neigung nach unten.",
+  "base": {
+   "up": 12,
+   "flat": 71,
+   "down": 17
+  }
  }
 ]
