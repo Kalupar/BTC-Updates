@@ -1,12 +1,13 @@
 {
- "checked": "2027-01-01T23:25:01Z",
+ "checked": "2027-01-02T00:27:12Z",
  "since": "2026-12-02",
  "tries": {
   "2026-12-30 running": 1,
   "2026-12-30 final": 1,
   "2026-12-31 running": 1,
   "2026-12-31 final": 1,
-  "2027-01-01 running": 1
+  "2027-01-01 running": 1,
+  "2027-01-01 final": 1
  },
  "days": {
   "2026-12-02": {
@@ -258,29 +259,28 @@
    "noise": true
   },
   "2027-01-01": {
-   "label": "Report: new Iran\nstrikes",
-   "label_de": "Bericht: neue\nIran-Angriffe",
-   "why": "Around 22:00 Vienna, news spread of a New York Post report that Trump has decided to restart air strikes on Iran. The White House has not confirmed it. BTC fell 2.3% that hour. Iran war worries and rising oil had already weighed on BTC since the 31 Dec drop.",
-   "why_de": "Gegen 22:00 Uhr Wiener Zeit verbreitete sich ein Bericht der New York Post: Trump habe entschieden, die Luftangriffe auf den Iran wieder aufzunehmen. Das Weiße Haus hat das nicht bestätigt. BTC fiel in dieser Stunde um 2,3 %. Sorgen um einen Iran-Krieg und steigender Ölpreis drückten BTC schon seit dem Einbruch am 31.12.",
+   "label": "US strikes on Iran",
+   "label_de": "US-Angriffe auf Iran",
+   "why": "From 22:00 Vienna time, reports said a US attack on Iran was close, and BTC fell fast. At 00:08 blasts were reported across Iran, and at 00:22 Trump confirmed US strikes. BTC then hit its low for the day. Crypto trades on holidays, so it reacted first.",
+   "why_de": "Ab 22:00 Uhr Wiener Zeit hieß es, ein US-Angriff auf den Iran stehe kurz bevor. BTC fiel schnell. Um 00:08 wurden Explosionen im Iran gemeldet, um 00:22 bestätigte Trump US-Angriffe. Danach erreichte BTC sein Tagestief. Krypto handelt auch an Feiertagen und reagierte zuerst.",
    "status": "reported",
    "links": [
     {
-     "name": "Israel National News",
-     "url": "https://www.israelnationalnews.com/news/440222"
+     "name": "AP (via Spectrum News)",
+     "url": "https://spectrumlocalnews.com/us/snplus/international/2027/01/01/iran-explosions-u-s--tensions"
     },
     {
-     "name": "Jerusalem Post",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-920066"
+     "name": "NBC News live blog",
+     "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
     },
     {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+     "name": "PrimeXBT",
+     "url": "https://primexbt.com/news/bitcoin-drops-under-47500-as-reports-point-to-a-possible-us-attack-on-iran"
     }
    ],
    "from": "2027-01-01T21:00Z",
-   "to": "2027-01-01T21:25Z",
-   "move": -1.9,
-   "provisional": true
+   "to": "2027-01-02T00:00Z",
+   "move": -3.0
   }
  }
 }
